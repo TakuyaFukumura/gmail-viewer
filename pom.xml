@@ -17,7 +17,7 @@
         <java.version>17</java.version>
         <groovy.version>4.0.33</groovy.version>
         <spock.version>2.3-groovy-4.0</spock.version>
-        <spotbugs.version>4.9.4.1</spotbugs.version>
+        <spotbugs.version>4.10.5.0</spotbugs.version>
     </properties>
 
     <dependencies>
