@@ -19,7 +19,7 @@ updates:
       prefix-development: "chore(deps-dev)"
       include: "scope"
     # 更新対象の設定
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 10
   # GitHub Actionsの更新設定
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -32,7 +32,7 @@ updates:
       - "dependencies"
     assignees:
       - "TakuyaFukumura"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 10
   # Dockerイメージの依存関係自動更新設定
   - package-ecosystem: "docker"
     directory: "/"
@@ -43,4 +43,4 @@ updates:
       timezone: "Asia/Tokyo"
     assignees:
       - "TakuyaFukumura"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 10
